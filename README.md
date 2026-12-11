@@ -1,4 +1,21 @@
-# How to map, measure, and close the context gap
+<p align="center">
+  <a href="https://getunblocked.com/?utm_source=github&utm_medium=readme&utm_campaign=context_gap_workshop">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://getunblocked.com/public/unblocked-logo-wordmark-on-dark.svg">
+      <img src="https://getunblocked.com/public/unblocked-logo-wordmark.svg" alt="Unblocked" height="48">
+    </picture>
+    <h3 align="center">How to map, measure, and close the context gap</h3>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://docs.getunblocked.com/?utm_source=github&utm_medium=readme&utm_campaign=context_gap_workshop"><strong>Docs</strong></a> ·
+  <a href="https://docs.getunblocked.com/api-reference?utm_source=github&utm_medium=readme&utm_campaign=context_gap_workshop"><strong>API</strong></a> ·
+  <a href="https://docs.getunblocked.com/changelog?utm_source=github&utm_medium=readme&utm_campaign=context_gap_workshop"><strong>Changelog</strong></a> ·
+  <a href="https://getunblocked.com/?utm_source=github&utm_medium=readme&utm_campaign=context_gap_workshop"><strong>Unblocked</strong></a>
+</p>
+
+---
 
 We are going to do three things in this lab: work out where your organization stands today, measure what your delivery looks like right now, and work out what it would take to close that gap.
 
